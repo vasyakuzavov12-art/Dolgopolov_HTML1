@@ -5,22 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dolgopolov_HTML1</title>
   <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: #101629;
-      color: #eef4ff;
-    }
-    h1 {
-      font: bold min(8vw, 5rem) monospace;
-      border-bottom: 4px solid #54dfc2;
-      padding-bottom: .25em;
-    }
+    body { margin: 8vh auto; padding: 0 6%; max-width: 720px; color: #172950; font: 19px/1.6 Georgia, serif; }
+    h1 { line-height: 1.25; font-size: clamp(32px, 6vw, 48px); }
+    h1 span { display: block; margin-top: 12px; font-size: 22px; }
+    h2 { border-top: 1px solid #bcc8dc; padding-top: 20px; font-size: 24px; }
+    a { color: #164eb5; text-underline-offset: 3px; }
+    ul { list-style: none; padding: 0; }
   </style>
 </head>
 <body>
-  <h1>Dolgopolov_HTML1</h1>
+  <main>
+    <h1>Долгополов Олег <span>4-й курс · Прикладная информатика</span></h1>
+    <p>Я учусь в <a href="https://kemsu.ru/">Кемеровском государственном университете</a>.</p>
+    <p>Мой уровень подготовки — средний. Планирую окончить университет в 2028 году.</p>
+    <h2>Мои социальные сети</h2>
+    <ul>
+      <li>👋 <a href="https://vk.ru/oleg112002">ВКонтакте</a></li>
+    </ul>
+  </main>
 </body>
 </html>
